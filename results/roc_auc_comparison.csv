@@ -1,0 +1,6 @@
+Model,Macro ROC-AUC,ROC-AUC (%)
+DistilBERT,0.932,93.2
+Logistic Regression,0.9104,91.04
+Naive Bayes,0.8951,89.51
+SVM,0.8918,89.18
+Random Forest,0.8809,88.09
