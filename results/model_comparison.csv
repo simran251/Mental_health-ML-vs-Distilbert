@@ -1,0 +1,7 @@
+Model,Accuracy (%)
+Logistic Regression,70.97
+Random Forest,67.48
+SVM,69.32
+Naive Bayes,62.99
+Ensemble (Hard Voting),70.48
+DistilBERT,75.0
