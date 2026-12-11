@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project uses Natural Language Processing (NLP) and Machine Learning
+This project uses Machine Learning
 to classify text into five mental health-related categories.
 
 The project compares traditional machine learning algorithms with
