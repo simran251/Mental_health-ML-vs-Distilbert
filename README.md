@@ -56,20 +56,18 @@ Random Forest, and Naive Bayes.
 - DistilBERT: A pretrained transformer model fine-tuned for
   five-class text classification.
 
-## 6. Model Performance
 
-The following results were obtained during the project experiments:
+### ROC-AUC Comparison
 
-| Model | Accuracy |
+| Model | Macro ROC-AUC |
 |---|---:|
-| DistilBERT | 75.00% |
-| Logistic Regression | 70.97% |
-| Ensemble (Hard Voting) | 70.48% |
-| SVM | 69.32% |
-| Random Forest | 67.48% |
-| Naive Bayes | 62.99% |
+| DistilBERT | 93.20% |
+| Logistic Regression | 91.04% |
+| Naive Bayes | 89.51% |
+| SVM | 89.18% |
+| Random Forest | 88.09% |
 
-All models were evaluated on a test set of 5,704 records.
+DistilBERT achieved the highest Macro ROC-AUC score of 93.20%.
 
 ## 7. Project Structure
 
@@ -87,6 +85,12 @@ Mental_health-ML-vs-Distilbert/
 |   |-- distilbert_mental_health_model.zip
 |
 |-- results/
+|   |-- fig3_confusion_matrices.png
+|   |-- model_accuracy_comparison.png
+|   |-- model_comparison.csv
+|   |-- roc_auc_comparison.csv
+|   |-- roc_auc_comparison.png
+|   |-- v6_classification_metrics.png
 |-- screenshots/
 |-- docs/
 |-- src/
@@ -135,6 +139,7 @@ The models are evaluated using:
 - Recall
 - F1-score
 - Confusion Matrix
+- ROC-AUC (Macro One-vs-Rest)
 
 ## 11. Limitations
 
